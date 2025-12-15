@@ -16,7 +16,7 @@ const App: React.FC = () => {
       appearance="inherit"
       radius="large"
       scaling="100%"
-      className="font-manrope min-h-screen w-full bg-gray-50 text-text-secondary"
+      className="min-h-screen w-full bg-gray-50 font-manrope text-text-secondary"
     >
       <Router>
         <Header />
