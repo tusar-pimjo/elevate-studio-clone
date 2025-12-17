@@ -1,4 +1,6 @@
+import { ArrowRight } from "lucide-react";
 import type { ComponentProps } from "react";
+import { Link } from "react-router-dom";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
 import { services } from "./data";
@@ -53,10 +55,21 @@ export function BenefitCard({
     >
       <Icon className="size-12 text-white" />
 
-      <h4 className="mt-12 text-lg font-semibold text-text-primary">{title}</h4>
-      <p className="mt-2 text-sm tracking-[0.28px] text-text-secondary">
-        {description}
-      </p>
+      <div>
+        <h4 className="mt-12 text-lg font-semibold text-text-primary">
+          {title}
+        </h4>
+        <p className="mt-2 text-sm tracking-[0.28px] text-text-secondary">
+          {description}
+        </p>
+      </div>
+
+      <Link
+        to="#"
+        className="mt-6 flex items-center gap-2 font-medium text-text-primary duration-300 hover:text-primary-base"
+      >
+        Explore Now <ArrowRight />
+      </Link>
     </article>
   );
 }
