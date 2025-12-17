@@ -1,5 +1,6 @@
 import HeroSection from "../components/home/HeroSection";
 import Introduction from "../components/home/Introduction";
+import ProjectsSection from "../components/home/ProjectsSection";
 import ServicesSection from "../components/home/ServicesSection";
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       <HeroSection />
       <Introduction />
       <ServicesSection />
+      <ProjectsSection />
     </div>
   );
 }
