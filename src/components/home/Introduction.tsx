@@ -1,23 +1,5 @@
 import Badge from "../ui/Badge";
-
-const stats = [
-  {
-    value: "240+",
-    title: "Projects Deliver",
-  },
-  {
-    value: "80%",
-    title: "Business Growth",
-  },
-  {
-    value: "5k+",
-    title: "Happy Clients",
-  },
-  {
-    value: "8+",
-    title: "Years Experience",
-  },
-];
+import { stats } from "./data";
 
 export default function Introduction() {
   return (

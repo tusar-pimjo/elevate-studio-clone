@@ -4,7 +4,7 @@ import Star from "../ui/icons/Star";
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="mb-10 pt-[170px] md:mb-14 lg:mb-0">
+    <section id="hero" className="pt-[170px]">
       <div className="bg-[linear-gradient(0deg,_#0E121B_2.87%,_#9284FA_51.43%,_rgba(255,_255,_255,_0.00)_100%)]">
         <div className="mx-auto w-full space-y-11 px-4 text-center md:px-0 lg:max-w-[766px]">
           {/* Hero content */}

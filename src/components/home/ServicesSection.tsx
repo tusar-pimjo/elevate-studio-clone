@@ -1,0 +1,62 @@
+import type { ComponentProps } from "react";
+import { cn } from "../../lib/utils";
+import Badge from "../ui/Badge";
+import { services } from "./data";
+
+export default function ServicesSection() {
+  return (
+    <section className="mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-20 md:pb-14 md:pt-28 lg:pb-20 lg:pt-[112px] xl:px-[112px]">
+      <div className="space-y-4 text-center">
+        <Badge className="">
+          <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" />
+          Services
+        </Badge>
+        <h2 className="mx-auto px-2 text-display-sm font-medium -tracking-[0.96px] text-text-primary sm:px-0 lg:max-w-[558px] lg:text-display-lg">
+          What We Do
+        </h2>
+        <p className="mx-auto w-4/5 px-2 text-md tracking-[0.16px] text-text-secondary md:w-[448px] lg:max-w-[448px] lg:px-0">
+          A complete set of design and development services to bring your ideas
+          to life.
+        </p>
+      </div>
+
+      <ul className="relative mt-10 grid w-full grid-cols-4 gap-3 md:mt-16 xl:gap-4">
+        {services.map((service, index) => (
+          <li key={index} className="col-span-4 sm:col-span-2 lg:col-span-1">
+            <BenefitCard {...service} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+interface FeatureCardProps {
+  title: string;
+  description: string;
+  icon: React.ElementType;
+  className?: string;
+}
+
+export function BenefitCard({
+  title,
+  description,
+  icon: Icon,
+  className,
+}: FeatureCardProps & ComponentProps<"article">) {
+  return (
+    <article
+      className={cn(
+        "group flex h-full flex-col items-start justify-center rounded-2xl bg-white p-7",
+        className,
+      )}
+    >
+      <Icon className="size-12 text-white" />
+
+      <h4 className="mt-12 text-lg font-semibold text-text-primary">{title}</h4>
+      <p className="mt-2 text-sm tracking-[0.28px] text-text-secondary">
+        {description}
+      </p>
+    </article>
+  );
+}
