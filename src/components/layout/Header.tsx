@@ -41,9 +41,9 @@ export default function Header() {
       animate={{
         backdropFilter: userOnTop ? "none" : "blur(10px)",
       }}
-      className={cn("fixed left-0 top-0 z-50 h-[70px] w-full md:h-[93px]")}
+      className={cn("fixed left-0 top-0 z-50 h-[70px] w-full md:h-20")}
     >
-      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between border-b border-transparent px-4 py-4 md:py-6 xl:px-28 xl:py-9">
+      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between border-b border-transparent px-4 py-4 xl:px-28">
         <Link
           to="/"
           className="w-[150px] text-text-primary focus-visible:outline-white md:max-w-[208px]"
