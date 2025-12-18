@@ -9,7 +9,7 @@ import {
   TwitterIcon,
 } from "lucide-react";
 import type { ComponentProps } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { cn } from "../../lib/utils";
 import Logo from "./Logo";
 
@@ -59,9 +59,24 @@ const socialLinks = [
   },
 ];
 
+const withCTAPages = ["/", "/projects", "/contact-us"];
+
 export default function Footer() {
+  const location = useLocation();
+
+  const showPadding = !withCTAPages.some((page) =>
+    location.pathname.includes(page),
+  );
+
+  console.log("🚀 ~ Footer ~ showPadding:", location.pathname, showPadding);
+
   return (
-    <footer className="overflow-hidden bg-gray-0 px-4 pb-4">
+    <footer
+      className={cn(
+        "overflow-hidden bg-gray-0 px-4 pb-4",
+        showPadding ? "pt-4" : "",
+      )}
+    >
       <div className="mx-auto max-w-[1440px] rounded-3xl bg-gray-50 px-4 pb-10 pt-14 md:rounded-[48px] md:px-6 lg:px-24 lg:pb-10 lg:pt-[60px]">
         <div className="mx-auto flex flex-col flex-wrap justify-between md:flex-row md:flex-nowrap md:items-center lg:items-start">
           {/* Brand */}
