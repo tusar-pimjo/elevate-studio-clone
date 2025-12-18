@@ -64,11 +64,12 @@ const withCTAPages = ["/", "/projects", "/contact-us"];
 export default function Footer() {
   const location = useLocation();
 
-  const showPadding = !withCTAPages.some((page) =>
-    location.pathname.includes(page),
-  );
-
-  console.log("🚀 ~ Footer ~ showPadding:", location.pathname, showPadding);
+  const showPadding = !withCTAPages.some((page) => {
+    if (page === "/") {
+      return location.pathname === "/";
+    }
+    return location.pathname.includes(page);
+  });
 
   return (
     <footer
