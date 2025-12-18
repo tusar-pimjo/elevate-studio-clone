@@ -1,4 +1,4 @@
-import HeroSection from "../components/home/HeroSection";
+import HeroSection from "../components/projects/HeroSection";
 import CTASection from "../components/shared/CTASection";
 
 export default function ProjectsPage() {
