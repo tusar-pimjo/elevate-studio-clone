@@ -1,11 +1,12 @@
-import CTASection from "../components/home/CTASection";
-import FAQSection from "../components/home/FAQSection";
+import { projects, usp } from "../components/home/data";
 import HeroSection from "../components/home/HeroSection";
 import Introduction from "../components/home/Introduction";
-import ProjectsSection from "../components/home/ProjectsSection";
 import ServicesSection from "../components/home/ServicesSection";
 import TestimonialsSection from "../components/home/TestimonialsSection";
-import USPSection from "../components/home/USPSection";
+import CTASection from "../components/shared/CTASection";
+import FAQSection from "../components/shared/FAQSection";
+import ProjectsSection from "../components/shared/ProjectsSection";
+import USPSection from "../components/shared/USPSection";
 
 export default function Home() {
   return (
@@ -13,8 +14,8 @@ export default function Home() {
       <HeroSection />
       <Introduction />
       <ServicesSection />
-      <ProjectsSection />
-      <USPSection />
+      <ProjectsSection projects={projects} />
+      <USPSection usp={usp} />
       <TestimonialsSection />
       <FAQSection />
       <CTASection />

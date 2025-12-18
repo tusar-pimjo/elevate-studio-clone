@@ -1,9 +1,14 @@
 import type { ComponentProps } from "react";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
-import { usp } from "./data";
 
-export default function USPSection() {
+interface USP {
+  title: string;
+  description: string;
+  icon: React.ElementType;
+}
+
+export default function USPSection({ usp }: { usp: USP[] }) {
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:py-28 lg:py-[112px] xl:px-[112px]">
@@ -32,10 +37,7 @@ export default function USPSection() {
   );
 }
 
-interface USPCardProps {
-  title: string;
-  description: string;
-  icon: React.ElementType;
+interface USPCardProps extends USP {
   className?: string;
 }
 

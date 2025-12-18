@@ -1,14 +1,14 @@
+import AlignJustify from "../ui/icons/AlignJustify";
+import BarChart from "../ui/icons/BarChart";
+import Headphone from "../ui/icons/Headphone";
+import Layer from "../ui/icons/Layer";
+import User from "../ui/icons/User";
+import Zap from "../ui/icons/Zap";
 import {
-  AlignJustifyIcon,
-  BarChart,
   BrandIdentityIcon,
   DevelopmentIcon,
   DigitalMarketingIcon,
-  Headphone,
-  Layer,
   UiUXIcon,
-  User,
-  Zap,
 } from "./Icons";
 
 export const services = [
@@ -101,7 +101,7 @@ export const usp = [
     title: "Pixel-Perfect Execution",
     description:
       "From spacing to typography—to give your brand a high-end, polished look.",
-    icon: AlignJustifyIcon,
+    icon: AlignJustify,
   },
   {
     title: "Fast & Reliable Delivery",

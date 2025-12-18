@@ -1,9 +1,15 @@
 import { type ComponentProps } from "react";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
-import { projects } from "./data";
 
-export default function ProjectsSection() {
+interface Project {
+  title: string;
+  category: string;
+  time: number;
+  image: string;
+}
+
+export default function ProjectsSection({ projects }: { projects: Project[] }) {
   return (
     <section className="mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-10 md:py-14 lg:pb-28 lg:pt-20 xl:px-[112px]">
       <div className="space-y-4 text-center">
@@ -23,7 +29,7 @@ export default function ProjectsSection() {
       <ul className="relative mt-10 grid w-full grid-cols-2 gap-3 md:mt-16 xl:gap-4">
         {projects.map((project, index) => (
           <li key={index} className="col-span-2 md:col-span-1">
-            <BenefitCard {...project} />
+            <ProjectCard {...project} />
           </li>
         ))}
       </ul>
@@ -31,21 +37,17 @@ export default function ProjectsSection() {
   );
 }
 
-interface FeatureCardProps {
-  title: string;
-  category: string;
-  time: number;
-  image: string;
+interface ProjectCardProps extends Project {
   className?: string;
 }
 
-export function BenefitCard({
+export function ProjectCard({
   title,
   category,
   time,
   image,
   className,
-}: FeatureCardProps & ComponentProps<"article">) {
+}: ProjectCardProps & ComponentProps<"article">) {
   return (
     <article
       className={cn(
