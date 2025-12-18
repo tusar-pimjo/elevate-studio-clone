@@ -9,9 +9,22 @@ interface Project {
   image: string;
 }
 
-export default function ProjectsSection({ projects }: { projects: Project[] }) {
+interface ProjectsSectionProps {
+  projects: Project[];
+  className?: string;
+}
+
+export default function ProjectsSection({
+  projects,
+  className,
+}: ProjectsSectionProps) {
   return (
-    <section className="mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-10 md:py-14 lg:pb-28 lg:pt-20 xl:px-[112px]">
+    <section
+      className={cn(
+        "mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-10 md:py-14 lg:pb-28 lg:pt-20 xl:px-[112px]",
+        className,
+      )}
+    >
       <div className="space-y-4 text-center">
         <Badge className="">
           <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" />

@@ -9,6 +9,7 @@ import Footer from "./src/components/layout/Footer";
 import Header from "./src/components/layout/Header";
 import Home from "./src/pages/Home";
 import NotFound from "./src/pages/NotFound";
+import ProjectsPage from "./src/pages/Projects";
 
 const App: React.FC = () => {
   return (
@@ -23,6 +24,7 @@ const App: React.FC = () => {
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/projects" element={<ProjectsPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
