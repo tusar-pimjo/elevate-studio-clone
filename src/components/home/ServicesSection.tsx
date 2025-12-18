@@ -25,7 +25,7 @@ export default function ServicesSection() {
       <ul className="relative mt-10 grid w-full grid-cols-4 gap-3 md:mt-16 xl:gap-4">
         {services.map((service, index) => (
           <li key={index} className="col-span-4 sm:col-span-2 lg:col-span-1">
-            <BenefitCard {...service} />
+            <FeatureCard {...service} />
           </li>
         ))}
       </ul>
@@ -40,7 +40,7 @@ interface FeatureCardProps {
   className?: string;
 }
 
-export function BenefitCard({
+export function FeatureCard({
   title,
   description,
   icon: Icon,

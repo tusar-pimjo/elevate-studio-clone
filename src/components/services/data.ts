@@ -35,3 +35,30 @@ export const services = [
     tags: ["Brand Guideline", "Logo", "Social Media Kit", "Color & Typography"],
   },
 ];
+
+export const process = [
+  {
+    id: 1,
+    title: "Discover",
+    description:
+      "We start by understanding your goals, audience, and brand direction to establish a clear project",
+  },
+  {
+    id: 2,
+    title: "Design",
+    description:
+      "We craft wireframes, UI layouts, visuals, and branding elements to create a modern, user-focused experience.",
+  },
+  {
+    id: 3,
+    title: "Build",
+    description:
+      "Your designs come to life through clean development—responsive, SEO-ready, and performance-focused.",
+  },
+  {
+    id: 4,
+    title: "Launch & Optimize",
+    description:
+      "We launch smoothly, monitor performance, and support growth through optimization and marketing.",
+  },
+];
