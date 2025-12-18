@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Minus, Plus } from "lucide-react";
-import { useState } from "react";
+import { useState, type ComponentProps } from "react";
 import Badge from "../ui/Badge";
 import Collapsible, {
   CollapsibleContent,
@@ -57,31 +57,37 @@ const faqs: FAQ[] = [
   },
 ];
 
-export default function FAQSection() {
+export default function FAQSection({
+  className,
+  ...props
+}: ComponentProps<"section">) {
   return (
-    <section
-      id="faq"
-      className="mx-auto px-4 py-20 md:py-[112px] xl:max-w-[1440px] xl:px-[112px]"
-    >
-      {/* Content */}
-      <div className="space-y-4 text-center">
-        <Badge className="">
-          <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" /> FAQ
-        </Badge>
-        <h2 className="mx-auto px-2 text-display-sm font-medium -tracking-[0.96px] text-text-primary sm:px-0 lg:max-w-[558px] lg:text-display-lg">
-          Frequently Asked Questions
-        </h2>
-        <p className="mx-auto w-4/5 px-2 text-md tracking-[0.16px] text-text-secondary md:w-[448px] lg:max-w-[468px] lg:px-0">
-          Helpful information to make your project journey smoother, faster, and
-          more transparent.
-        </p>
+    <section className={className} {...props}>
+      <div
+        id="faq"
+        className={
+          "mx-auto px-4 py-20 md:py-[112px] xl:max-w-[1440px] xl:px-[112px]"
+        }
+      >
+        {/* Content */}
+        <div className="space-y-4 text-center">
+          <Badge className="">
+            <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" /> FAQ
+          </Badge>
+          <h2 className="mx-auto px-2 text-display-sm font-medium -tracking-[0.96px] text-text-primary sm:px-0 lg:max-w-[558px] lg:text-display-lg">
+            Frequently Asked Questions
+          </h2>
+          <p className="mx-auto w-4/5 px-2 text-md tracking-[0.16px] text-text-secondary md:w-[448px] lg:max-w-[468px] lg:px-0">
+            Helpful information to make your project journey smoother, faster,
+            and more transparent.
+          </p>
+        </div>
+        <ul className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2">
+          {faqs.map((faq) => (
+            <FAQItem key={faq.id} {...faq} />
+          ))}
+        </ul>
       </div>
-
-      <ul className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2">
-        {faqs.map((faq) => (
-          <FAQItem key={faq.id} {...faq} />
-        ))}
-      </ul>
     </section>
   );
 }
