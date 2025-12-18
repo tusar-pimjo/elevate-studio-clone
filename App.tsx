@@ -7,6 +7,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 import Footer from "./src/components/layout/Footer";
 import Header from "./src/components/layout/Header";
+import ContactPage from "./src/pages/Contact";
 import Home from "./src/pages/Home";
 import NotFound from "./src/pages/NotFound";
 import ProjectsPage from "./src/pages/Projects";
@@ -27,6 +28,7 @@ const App: React.FC = () => {
             <Route path="/" element={<Home />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/contact-us" element={<ContactPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
