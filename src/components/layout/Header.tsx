@@ -97,7 +97,6 @@ function MobileMenubar() {
 
   const handleNavigation = () => {
     setIsOpen(false);
-    window.scrollTo({ top: 0 });
   };
 
   useEffect(() => {

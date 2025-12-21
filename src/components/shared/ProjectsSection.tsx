@@ -64,10 +64,7 @@ export function ProjectCard({
 }: ProjectCardProps & ComponentProps<"article">) {
   return (
     <article
-      className={cn(
-        "h-full space-y-2.5 rounded-[20px] bg-white p-[10px]",
-        className,
-      )}
+      className={cn("h-full rounded-[20px] bg-white p-[10px]", className)}
     >
       <div className="flex items-center justify-between rounded-xl bg-gray-50 px-6 py-5">
         <div className="flex items-center gap-4">
@@ -88,7 +85,9 @@ export function ProjectCard({
         </p>
       </div>
 
-      <img src={image} alt={title} className="rounded-[14px]" />
+      <Link to="/projects/project-details" className="mt-2.5 block">
+        <img src={image} alt={title} className="rounded-[14px]" />
+      </Link>
     </article>
   );
 }

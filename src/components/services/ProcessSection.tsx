@@ -53,7 +53,7 @@ export function ProcessCard({
   return (
     <article
       className={cn(
-        "group flex h-full flex-col items-start justify-center",
+        "group flex h-full flex-col items-center justify-center md:items-start",
         className,
       )}
     >
@@ -70,7 +70,7 @@ export function ProcessCard({
         {title}
       </h3>
 
-      <p className="mt-3 text-sm tracking-[0.28px] text-text-disabled">
+      <p className="mt-3 text-center text-sm tracking-[0.28px] text-text-disabled md:text-start">
         {description}
       </p>
     </article>

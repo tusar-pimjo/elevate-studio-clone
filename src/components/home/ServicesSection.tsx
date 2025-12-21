@@ -25,7 +25,7 @@ export default function ServicesSection() {
       <ul className="relative mt-10 grid w-full grid-cols-4 gap-3 md:mt-16 xl:gap-4">
         {services.map((service, index) => (
           <li key={index} className="col-span-4 sm:col-span-2 lg:col-span-1">
-            <FeatureCard {...service} />
+            <ServiceCard {...service} />
           </li>
         ))}
       </ul>
@@ -33,19 +33,19 @@ export default function ServicesSection() {
   );
 }
 
-interface FeatureCardProps {
+interface ServiceCardProps {
   title: string;
   description: string;
   icon: React.ElementType;
   className?: string;
 }
 
-export function FeatureCard({
+export function ServiceCard({
   title,
   description,
   icon: Icon,
   className,
-}: FeatureCardProps & ComponentProps<"article">) {
+}: ServiceCardProps & ComponentProps<"article">) {
   return (
     <article
       className={cn(
@@ -65,7 +65,7 @@ export function FeatureCard({
       </div>
 
       <Link
-        to="#"
+        to="/services"
         className="mt-6 flex items-center gap-2 font-medium text-text-primary duration-300 hover:text-primary-base"
       >
         Explore Now <ArrowRight />

@@ -27,11 +27,11 @@ const infoLinks = [
   {
     title: "Services",
     links: [
-      { name: "UI/UX Design ", href: "#" },
-      { name: "Development", href: "#" },
-      { name: "Branding & Identity", href: "#" },
-      { name: "Digital Marketing", href: "#" },
-      { name: "Product Design", href: "#" },
+      { name: "UI/UX Design ", href: "/services" },
+      { name: "Development", href: "/services" },
+      { name: "Branding & Identity", href: "/services" },
+      { name: "Digital Marketing", href: "/services" },
+      { name: "Product Design", href: "/services" },
     ],
   },
 ];
