@@ -1,6 +1,7 @@
 import AboutUsSection from "../components/about/AboutUsSection";
 import { usp } from "../components/about/data";
 import HeroSection from "../components/about/HeroSection";
+import TeamSection from "../components/about/TeamSection";
 import USPSection from "../components/shared/USPSection";
 
 export default function AboutPage() {
@@ -9,6 +10,7 @@ export default function AboutPage() {
       <HeroSection />
       <AboutUsSection />
       <USPSection usp={usp} className="*:py-10 md:*:py-16 lg:*:py-20" />
+      <TeamSection />
     </div>
   );
 }
