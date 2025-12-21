@@ -8,9 +8,14 @@ interface USP {
   icon: React.ElementType;
 }
 
-export default function USPSection({ usp }: { usp: USP[] }) {
+export default function USPSection({
+  usp,
+  ...props
+}: {
+  usp: USP[];
+} & ComponentProps<"section">) {
   return (
-    <section className="bg-white">
+    <section className="bg-white" {...props}>
       <div className="mx-auto max-w-[1440px] px-4 py-20 md:py-28 lg:py-[112px] xl:px-[112px]">
         <div className="space-y-4 text-center">
           <Badge className="">
