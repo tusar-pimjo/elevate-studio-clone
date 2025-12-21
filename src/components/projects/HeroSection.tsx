@@ -10,7 +10,7 @@ interface Project {
   image: string;
 }
 
-export default function ProjectsSection() {
+export default function HeroSection() {
   return (
     <section
       className={
