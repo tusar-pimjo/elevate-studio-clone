@@ -30,38 +30,6 @@ export default function LocationCard() {
             </div>
           </li>
         ))}
-
-        {/* Email */}
-        {/* <li className="flex gap-4 pl-[65px]">
-          <span aria-hidden="true">
-            <Mail />
-          </span>
-
-          <div>
-            <p className="font-medium">Email</p>
-            <p className="text-sm">Speak to our friendly team</p>
-            <a href="mailto:hello@elevate.com" className="underline">
-              hello@elevate.com
-            </a>
-          </div>
-        </li> */}
-
-        {/* Address */}
-        {/* <li className="flex gap-4 pl-[65px]">
-
-          <div>
-            <p className="font-medium">Office Address</p>
-            <p className="text-sm">Visit our office today</p>
-            <a
-              href="https://maps.google.com/?q=..."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline"
-            >
-              View on Google Maps
-            </a>
-          </div>
-        </li> */}
       </ul>
     </address>
   );

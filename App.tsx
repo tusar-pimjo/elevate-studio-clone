@@ -11,6 +11,7 @@ import AboutPage from "./src/pages/About";
 import ContactPage from "./src/pages/Contact";
 import Home from "./src/pages/Home";
 import NotFound from "./src/pages/NotFound";
+import ProjectDetailsPage from "./src/pages/ProjectDetails";
 import ProjectsPage from "./src/pages/Projects";
 import ServicesPage from "./src/pages/Services";
 
@@ -29,6 +30,7 @@ const App: React.FC = () => {
             <Route path="/" element={<Home />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/projects/:slug" element={<ProjectDetailsPage />} />
             <Route path="/about-us" element={<AboutPage />} />
             <Route path="/contact-us" element={<ContactPage />} />
             <Route path="*" element={<NotFound />} />

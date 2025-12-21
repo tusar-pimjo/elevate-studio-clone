@@ -40,6 +40,7 @@ export default function Header() {
     <motion.header
       animate={{
         backdropFilter: userOnTop ? "none" : "blur(10px)",
+        backgroundColor: userOnTop ? "transparent" : "rgba(255, 255, 255, 0.5)",
       }}
       className={cn("fixed left-0 top-0 z-50 h-[70px] w-full md:h-20")}
     >
