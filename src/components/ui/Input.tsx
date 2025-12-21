@@ -8,7 +8,7 @@ export default function Input({
   return (
     <input
       className={cn(
-        "w-full rounded-full border border-border-tertiary bg-background-primary px-5 py-3 text-sm tracking-[0.28px] text-text-tertiary shadow-xs outline-none transition-colors duration-200 focus-visible:border-primary-base focus-visible:text-text-secondary focus-visible:shadow-[0_0_0_4px_rgba(114,_92,_255,_0.20)]",
+        "w-full rounded-full border border-border-tertiary bg-background-primary px-5 py-3 text-sm tracking-[0.28px] text-text-secondary shadow-xs outline-none transition-colors duration-200 placeholder:text-text-tertiary focus-visible:border-primary-base focus-visible:shadow-[0_0_0_4px_rgba(114,_92,_255,_0.20)]",
         className,
       )}
       {...props}

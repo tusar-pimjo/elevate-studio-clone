@@ -49,7 +49,7 @@ export function ServiceCard({
   return (
     <article
       className={cn(
-        "group flex h-full flex-col items-start justify-center rounded-2xl bg-white p-7",
+        "group flex h-full flex-col items-start justify-center rounded-2xl border-2 border-transparent bg-white p-7 duration-300 hover:border-primary-base",
         className,
       )}
     >

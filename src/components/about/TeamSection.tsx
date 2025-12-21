@@ -1,4 +1,6 @@
+import { Instagram, Linkedin, Twitter } from "lucide-react";
 import type { ComponentProps } from "react";
+import { Link } from "react-router-dom";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
 
@@ -67,7 +69,7 @@ function MemberCard({
   return (
     <article
       className={cn(
-        "flex flex-col items-start justify-center gap-y-2 md:mx-0 lg:gap-y-5",
+        "group relative flex flex-col items-start justify-center gap-y-2 overflow-hidden md:mx-0 lg:gap-y-5",
         className,
       )}
     >
@@ -82,6 +84,27 @@ function MemberCard({
         <p className="text-sm tracking-[0.28px] text-text-secondary">
           {position}
         </p>
+      </div>
+
+      <div className="absolute -right-[30px] top-[22px] flex flex-col gap-1.5 duration-300 group-hover:right-[22px]">
+        <Link
+          to="#"
+          className="flex size-[30px] items-center justify-center rounded-full bg-white p-1.5"
+        >
+          <Linkedin className="size-6 text-text-primary duration-300 hover:text-primary-base" />
+        </Link>
+        <Link
+          to="#"
+          className="flex size-[30px] items-center justify-center rounded-full bg-white p-1.5"
+        >
+          <Twitter className="size-6 text-text-primary duration-300 hover:text-primary-base" />
+        </Link>
+        <Link
+          to="#"
+          className="flex size-[30px] items-center justify-center rounded-full bg-white p-1.5"
+        >
+          <Instagram className="size-6 text-text-primary duration-300 hover:text-primary-base" />
+        </Link>
       </div>
     </article>
   );

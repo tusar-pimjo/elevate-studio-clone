@@ -52,27 +52,30 @@ export default function Testimonials() {
             {testimonials.map((testimonial) => (
               <figure
                 key={testimonial.name}
-                className="flex flex-col items-start justify-between gap-2.5 rounded-xl bg-gray-800 p-6 md:h-full md:w-1/2 lg:w-full"
+                className="flex flex-col items-start justify-between rounded-xl bg-gray-800 p-6 md:h-full md:w-1/2 lg:w-full"
               >
                 <Quote
                   aria-hidden="true"
                   className="size-4 text-primary-light"
                 />
 
-                <blockquote className={"text-lg text-text-white"}>
+                <blockquote className={"mt-2.5 text-lg text-text-white"}>
                   {testimonial.review}
                 </blockquote>
 
-                <figcaption className="flex items-center justify-start gap-x-2.5">
+                <figcaption className="mt-4 flex items-center justify-start gap-x-2.5">
                   <img
                     src={testimonial.image}
                     alt=""
                     loading="lazy"
                     className="size-[42px] rounded-full border-2 border-white"
                   />
-                  <div className="flex items-center gap-2">
-                    <p className="text-sm font-medium tracking-[0.28px] text-white">
-                      {testimonial.name}, {testimonial.title}
+                  <div className="">
+                    <p className="text-md tracking-[0.16px] text-white">
+                      {testimonial.name}
+                    </p>
+                    <p className="text-sm tracking-[0.28px] text-[rgba(153,_160,_174,_1)]">
+                      {testimonial.title}
                     </p>
                   </div>
                 </figcaption>

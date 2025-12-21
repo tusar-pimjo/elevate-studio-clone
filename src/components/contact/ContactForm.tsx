@@ -13,7 +13,7 @@ import { services } from "./data";
 export default function ContactForm() {
   return (
     <section className="mx-auto max-w-[1440px] px-4 xl:px-[112px]">
-      <div className="flex flex-col justify-between gap-4 rounded-[20px] bg-gray-50 p-3 md:flex-row lg:flex-row lg:gap-5">
+      <div className="flex flex-col justify-between gap-3 rounded-[20px] bg-gray-50 p-3 md:flex-row lg:flex-row">
         <Content />
         <Form />
       </div>
@@ -198,7 +198,7 @@ function Form() {
       </div>
 
       <Button type="submit" className="mt-2">
-        Start Your Project
+        Send Message
       </Button>
     </form>
   );

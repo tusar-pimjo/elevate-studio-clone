@@ -76,8 +76,8 @@ export default function Header() {
           </ul>
         </nav>
 
-        <ButtonLink to="/" className="hidden lg:block">
-          Start Your Project
+        <ButtonLink to="/contact-us" className="hidden lg:block">
+          Contact Us
         </ButtonLink>
 
         <MobileMenubar />

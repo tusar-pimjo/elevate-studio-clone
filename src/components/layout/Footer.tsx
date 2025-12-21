@@ -129,7 +129,10 @@ function CompanyInfo() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <link.icon aria-hidden="true" className="size-5" />
+                <link.icon
+                  aria-hidden="true"
+                  className="size-5 text-gray-500 duration-300 hover:text-primary-base"
+                />
               </Link>
             </li>
           ))}

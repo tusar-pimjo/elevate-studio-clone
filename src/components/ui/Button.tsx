@@ -16,7 +16,7 @@ export default function Button({
 
   const variantStyle =
     variant === "secondary"
-      ? "border border-border-tertiary bg-white text-text-primary ring-transparent hover:bg-gray-50 focus-visible:ring-4 focus-visible:ring-[#f2f4f7]"
+      ? "border border-border-tertiary bg-white text-text-primary ring-transparent hover:bg-gray-200 focus-visible:ring-4 focus-visible:ring-[#f2f4f7]"
       : "bg-primary-base text-text-white hover:bg-[#8774ff] focus-visible:bg-[#8774ff] focus-visible:ring-4 focus-visible:ring-[rgba(125,_82,_244,_0.12)]";
 
   return (

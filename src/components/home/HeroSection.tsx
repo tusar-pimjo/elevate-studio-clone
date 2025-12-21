@@ -4,12 +4,12 @@ import Star from "../ui/icons/Star";
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="pt-[170px]">
-      <div className="bg-[linear-gradient(0deg,_#0E121B_2.87%,_#9284FA_51.43%,_rgba(255,_255,_255,_0.00)_100%)]">
+    <section id="hero" className="">
+      <div className="bg-[linear-gradient(0deg,_#0E121B_2.87%,_#9284FA_38%,_#ffffff_70%,_#ffffff_100%)] pt-[170px]">
         <div className="mx-auto w-full space-y-11 px-4 text-center md:px-0 lg:max-w-[766px]">
           {/* Hero content */}
           <div className="mx-auto flex max-w-[400px] flex-col items-center gap-4 md:max-w-[500px] lg:max-w-full">
-            <Badge className="gap-2 bg-[linear-gradient(90deg,_rgba(219,_231,_255,_0.50)_0%,_rgba(255,_255,_255,_0.50)_100%)] p-1.5 text-text-secondary">
+            <Badge className="gap-2 bg-[linear-gradient(90deg,_rgba(219,_231,_255,_0.50)_0%,_#ffffff_100%)] p-1.5 text-text-secondary">
               <ClutchLogo />
               <span className="flex items-center gap-1">
                 <Star className="size-4 text-yellow-500" />
@@ -40,12 +40,14 @@ export default function HeroSection() {
         </div>
 
         {/* Hero image */}
-        <div className="mx-auto mt-10 w-full overflow-hidden px-4 md:mt-20 lg:mt-[107px] xl:w-[1302px]">
+        <div className="relative mt-10 px-4 md:mt-20 lg:mt-[107px]">
           <img
             src="/assets/images/hero-image.png"
             alt="Hero Image"
-            className="h-full w-full rounded-xl object-cover md:rounded-3xl lg:rounded-[42px]"
+            className="mx-auto h-full w-full rounded-t-xl object-cover md:rounded-t-3xl lg:rounded-t-[42px] xl:w-[1302px]"
           />
+
+          <div className="absolute bottom-0 left-0 right-0 h-[265.203px] bg-[linear-gradient(0deg,_#0E121B_7.75%,_rgba(14,_18,_27,_0.50)_43.9%,_rgba(77,_72,_132,_0.00)_88.61%)]"></div>
         </div>
       </div>
     </section>

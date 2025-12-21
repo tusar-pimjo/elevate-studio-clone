@@ -2,7 +2,7 @@ import ButtonLink from "../ui/ButtonLink";
 
 export default function CTASection() {
   return (
-    <section className="bg-[linear-gradient(180deg,_#0E121B_2.87%,_#9284FA_51.43%,_#ffffff_100%)]">
+    <section className="bg-[linear-gradient(180deg,_hsla(222,_32%,_8%,_1)_2.87%,_hsla(247,_92%,_75%,_1)_51.43%,_hsla(247,_92%,_75%,_.08)_80%,_#ffffff_100%)]">
       <div className="mx-auto px-4 py-20 md:py-[112px] xl:max-w-[1440px] xl:px-[112px]">
         {/* Content */}
         <div className="text-center">
