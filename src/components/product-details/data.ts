@@ -21,3 +21,20 @@ export const results = [
   "35% Decrease in user confusion in key flows",
   "+50% Growth in trial-to-paid conversions",
 ];
+
+export const projects = [
+  {
+    id: "1",
+    title: "Blendora Website  ",
+    category: "Website",
+    time: 2024,
+    image: "/assets/images/blendora-website.webp",
+  },
+  {
+    id: "2",
+    title: "Ecomora Brand Identity",
+    category: "Branding",
+    time: 2024,
+    image: "/assets/images/ecomora-brand-identity.webp",
+  },
+];

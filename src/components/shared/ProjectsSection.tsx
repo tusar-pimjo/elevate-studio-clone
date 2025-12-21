@@ -1,8 +1,9 @@
 import { type ComponentProps } from "react";
+import { Link } from "react-router-dom";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
 
-interface Project {
+export interface Project {
   title: string;
   category: string;
   time: number;
@@ -50,7 +51,7 @@ export default function ProjectsSection({
   );
 }
 
-interface ProjectCardProps extends Project {
+export interface ProjectCardProps extends Project {
   className?: string;
 }
 
@@ -70,9 +71,12 @@ export function ProjectCard({
     >
       <div className="flex items-center justify-between rounded-xl bg-gray-50 px-6 py-5">
         <div className="flex items-center gap-4">
-          <h4 className="text-md font-medium tracking-[0.16px] text-text-primary">
+          <Link
+            to="/projects/project-details"
+            className="text-md font-medium tracking-[0.16px] text-text-primary"
+          >
             {title}
-          </h4>
+          </Link>
 
           <span className="text-xs tracking-[0.24px] text-text-tertiary">
             /{time}
