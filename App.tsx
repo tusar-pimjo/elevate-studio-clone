@@ -7,6 +7,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 import Footer from "./src/components/layout/Footer";
 import Header from "./src/components/layout/Header";
+import ScrollToTop from "./src/components/layout/ScrollToTop";
 import AboutPage from "./src/pages/About";
 import ContactPage from "./src/pages/Contact";
 import Home from "./src/pages/Home";
@@ -38,6 +39,7 @@ const App: React.FC = () => {
         </main>
         <Footer />
 
+        <ScrollToTop />
         <ToastContainer
           position="top-right"
           autoClose={3000}
