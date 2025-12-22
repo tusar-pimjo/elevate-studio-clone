@@ -15,7 +15,7 @@ export default function HeroSection() {
   return (
     <section
       className={
-        "mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[150px] md:py-14 md:pt-[160px] lg:pb-28 lg:pt-[160px] xl:px-[112px]"
+        "mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[128px] md:py-14 md:pt-[170px] lg:pb-28 xl:px-[112px]"
       }
     >
       <div className="space-y-4 text-center">

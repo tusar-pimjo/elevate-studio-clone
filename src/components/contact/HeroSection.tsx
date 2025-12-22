@@ -2,7 +2,7 @@ import Badge from "../ui/Badge";
 
 export default function HeroSection() {
   return (
-    <section className="mx-auto max-w-[1440px] px-4 pb-10 pt-[170px] xl:p-[112px]">
+    <section className="mx-auto max-w-[1440px] px-4 pb-10 pt-[128px] md:pt-[170px] xl:p-[112px]">
       <div className="flex flex-col items-end justify-between gap-2 text-center md:flex-row md:text-start">
         <div className="max-w-[469px] space-y-4 md:text-start">
           <Badge className="">

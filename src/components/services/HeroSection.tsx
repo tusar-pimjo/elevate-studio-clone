@@ -5,7 +5,7 @@ import { services } from "./data";
 
 export default function HeroSection() {
   return (
-    <section className="mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[170px] md:pb-14 lg:pb-20 xl:px-[112px]">
+    <section className="mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[128px] md:pb-14 lg:pb-20 xl:px-[112px] md:pt-[170px]">
       <div className="space-y-4 text-center">
         <Badge className="">
           <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" />

@@ -1,6 +1,6 @@
-import HeroSection from "../components/product-details/HeroSection";
-import ProjectDetails from "../components/product-details/ProjectDetails";
-import Projects from "../components/product-details/Projects";
+import HeroSection from "../components/project-details/HeroSection";
+import ProjectDetails from "../components/project-details/ProjectDetails";
+import Projects from "../components/project-details/Projects";
 import CTASection from "../components/shared/CTASection";
 
 export default function ProjectDetailsPage() {

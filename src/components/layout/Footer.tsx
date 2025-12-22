@@ -92,7 +92,7 @@ export default function Footer() {
 
         {/* Branding text */}
         <img
-          src="/assets/images/branding.webp"
+          src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/branding.webp"
           alt=""
           className="mx-auto mt-8 lg:mt-[50px]"
           role="presentation"
@@ -185,7 +185,7 @@ function Address() {
     "block text-sm font-medium tracking-[0.16px] text-text-secondary lg:text-md";
 
   return (
-    <address className="mb-[68px] mt-11 grid grid-cols-2 gap-8 border-y border-[#eaecf1] py-8 not-italic md:grid-cols-4">
+    <address className="my-11 grid grid-cols-2 gap-8 border-y border-[#eaecf1] py-8 not-italic md:mb-[68px] md:grid-cols-4">
       <section className="max-w-[254px]">
         <AddressTitle>
           <Phone aria-hidden="true" />
@@ -249,11 +249,12 @@ function AddressTitle({ className, children, ...props }: ComponentProps<"h3">) {
 
 function Copyright() {
   return (
-    <div className="mt-10 flex flex-col items-center justify-between md:mt-9 lg:flex-row">
+    <div className="mt-10 flex flex-col-reverse items-center justify-between gap-y-4 md:mt-9 lg:flex-row">
       <p className="text-center text-sm font-medium tracking-[0.28px] text-text-tertiary sm:text-left">
         © 2025 Elevate Studio . All rights reserved.
       </p>
-      <div className="mt-4 lg:mt-0">
+
+      <div>
         <Link
           to={"#"}
           className="text-sm tracking-[0.56px] text-text-secondary hover:text-text-primary"

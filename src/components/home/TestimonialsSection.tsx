@@ -9,7 +9,8 @@ const testimonials = [
   {
     name: "James Liu",
     title: "Frontend developer",
-    image: "/assets/images/james-liu.webp",
+    image:
+      "https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/james-liu.webp",
     review:
       "Elevate Studio modular design let us customize effortlessly. Our landing page performance soared.",
     rating: 5,
@@ -17,7 +18,8 @@ const testimonials = [
   {
     name: "Sara Olivia",
     title: "Business Manager",
-    image: "/assets/images/sara-olivia.webp",
+    image:
+      "https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/sara-olivia.webp",
     review:
       "From setup to launch, Elevate was seamless. It’s the best template we’ve used so far",
     rating: 5,
@@ -84,7 +86,7 @@ export default function Testimonials() {
           </li>
 
           {/* Right card */}
-          <li className="relative isolate gap-y-11 overflow-hidden rounded-[22px] bg-[url('/assets/images/daniel-carter-lg.webp')] bg-cover bg-center">
+          <li className="relative isolate gap-y-11 overflow-hidden rounded-[22px] bg-[url('https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/daniel-carter-lg.webp')] bg-cover bg-center">
             <figure className="flex h-full w-full flex-col justify-end p-6">
               <Quote className="mt-10 size-4 text-white md:mt-24" />
 
@@ -96,7 +98,9 @@ export default function Testimonials() {
 
               <figcaption className="mt-6 flex items-center justify-start gap-x-2.5">
                 <img
-                  src={"/assets/images/daniel-carter.webp"}
+                  src={
+                    "https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/daniel-carter.webp"
+                  }
                   alt=""
                   loading="lazy"
                   className="size-[42px] rounded-full border-2 border-white"
@@ -118,7 +122,7 @@ export default function Testimonials() {
       </div>
 
       <img
-        src="/assets/images/testimonial-background.webp"
+        src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/testimonial-background.webp"
         alt=""
         role="presentation"
         className="absolute inset-0 -z-[1] h-full w-full"
@@ -174,17 +178,17 @@ function TestimonialStat() {
             aria-label="Customer photos representing our client base"
           >
             <img
-              src="/assets/images/user-one.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-one.webp"
               alt="Happy customer"
               className="h-10 w-10 rounded-xl border-2 border-gray-700"
             />
             <img
-              src="/assets/images/user-two.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-two.webp"
               alt="Happy customer"
               className="h-10 w-10 rounded-xl border-2 border-gray-700"
             />
             <img
-              src="/assets/images/user-three.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-three.webp"
               alt="Happy customer"
               className="h-10 w-10 rounded-xl border-2 border-gray-700"
             />

@@ -1,5 +1,4 @@
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
-import { Menu, X } from "lucide-react";
 import { Activity, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, NavLink } from "react-router-dom";
@@ -119,9 +118,9 @@ function MobileMenubar() {
       <Button
         ref={triggerRef}
         onClick={toggleOpenState}
-        className="size-9 rounded-lg p-0"
+        className="rounded-lg px-4 py-2 text-sm"
       >
-        {isOpen ? <X className="size-5" /> : <Menu className="size-5" />}
+        {isOpen ? "Close" : "Menu"}
       </Button>
 
       {createPortal(
@@ -129,7 +128,7 @@ function MobileMenubar() {
           <div
             ref={contentRef}
             className={
-              "fixed right-0 top-20 z-50 w-full max-w-[425px] rounded-xl border border-[rgba(255,_255,_255,_0.16)] bg-[rgba(255,_255,_255,_0.12)] p-5 pr-4 shadow-[0_0_0_1.457px_rgba(0,_0,_0,_0.00),_0_1.457px_1.457px_-0.729px_rgba(0,_0,_0,_0.01),_0_4.372px_4.372px_-2.186px_rgba(0,_0,_0,_0.03),_0_8.745px_8.745px_-4.372px_rgba(0,_0,_0,_0.06),_0_17.49px_17.49px_-8.745px_rgba(0,_0,_0,_0.06),_0_34.98px_34.98px_-17.49px_rgba(0,_0,_0,_0.06)] backdrop-blur-[17.489877700805664px] md:right-4"
+              "fixed right-0 top-20 z-50 w-full max-w-[425px] rounded-xl border border-[rgba(255,_255,_255,_0.16)] bg-[rgba(255,255,255,0.25)] p-5 pr-4 shadow-[0_0_0_1.457px_rgba(0,_0,_0,_0.00),_0_1.457px_1.457px_-0.729px_rgba(0,_0,_0,_0.01),_0_4.372px_4.372px_-2.186px_rgba(0,_0,_0,_0.03),_0_8.745px_8.745px_-4.372px_rgba(0,_0,_0,_0.06),_0_17.49px_17.49px_-8.745px_rgba(0,_0,_0,_0.06),_0_34.98px_34.98px_-17.49px_rgba(0,_0,_0,_0.06)] backdrop-blur-[17.489877700805664px] md:right-4"
             }
           >
             <ul className="flex flex-col gap-y-3.5 py-2">
@@ -154,8 +153,12 @@ function MobileMenubar() {
               ))}
             </ul>
 
-            <ButtonLink to="/" onClick={handleNavigation} className="w-full">
-              Start Your Project
+            <ButtonLink
+              to="/contact-us"
+              onClick={handleNavigation}
+              className="w-full"
+            >
+              Contact Us
             </ButtonLink>
           </div>
         </Activity>,

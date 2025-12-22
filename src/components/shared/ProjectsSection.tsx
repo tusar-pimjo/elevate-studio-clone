@@ -1,7 +1,9 @@
+import { ArrowUpRight } from "lucide-react";
 import { type ComponentProps } from "react";
 import { Link } from "react-router-dom";
 import { cn } from "../../lib/utils";
 import Badge from "../ui/Badge";
+import ButtonLink from "../ui/ButtonLink";
 
 export interface Project {
   title: string;
@@ -26,18 +28,24 @@ export default function ProjectsSection({
         className,
       )}
     >
-      <div className="space-y-4 text-center">
-        <Badge className="">
-          <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" />
-          Projects
-        </Badge>
-        <h2 className="mx-auto px-2 text-display-sm font-medium -tracking-[0.96px] text-text-primary sm:px-0 lg:max-w-[558px] lg:text-display-lg">
-          Our Recent work
-        </h2>
-        <p className="mx-auto w-4/5 px-2 text-md tracking-[0.16px] text-text-secondary md:w-[448px] lg:max-w-[448px] lg:px-0">
-          A collection of recent projects we crafted for brands across different
-          industries.
-        </p>
+      <div className="flex flex-col items-center justify-between gap-4 md:flex-row md:items-end">
+        <div className="space-y-4 text-center md:text-left">
+          <Badge className="">
+            <span className="size-1.5 shrink-0 rounded-full bg-[#B090FF]" />
+            Projects
+          </Badge>
+          <h2 className="mx-auto px-2 text-display-sm font-medium -tracking-[0.96px] text-text-primary sm:px-0 lg:max-w-[558px] lg:text-display-lg">
+            Our Recent work
+          </h2>
+          <p className="mx-auto w-4/5 px-2 text-md tracking-[0.16px] text-text-secondary md:w-[448px] lg:max-w-[448px] lg:px-0">
+            A collection of recent projects we crafted for brands across
+            different industries.
+          </p>
+        </div>
+
+        <ButtonLink to={"/projects"} className="w-full md:w-fit max-sm:text-xs">
+          View all Project <ArrowUpRight className="size-4 md:size-5" />
+        </ButtonLink>
       </div>
 
       <ul className="relative mt-10 grid w-full grid-cols-2 gap-3 md:mt-16 xl:gap-4">
@@ -70,7 +78,7 @@ export function ProjectCard({
         <div className="flex items-center gap-4">
           <Link
             to="/projects/project-details"
-            className="text-md font-medium tracking-[0.16px] text-text-primary"
+            className="w-fit text-md font-medium tracking-[0.16px] text-text-primary max-sm:max-w-[135px]"
           >
             {title}
           </Link>

@@ -28,13 +28,15 @@ export const projects = [
     title: "Blendora Website  ",
     category: "Website",
     time: 2024,
-    image: "/assets/images/blendora-website.webp",
+    image:
+      "https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/blendora-website.webp",
   },
   {
     id: "2",
     title: "Ecomora Brand Identity",
     category: "Branding",
     time: 2024,
-    image: "/assets/images/ecomora-brand-identity.webp",
+    image:
+      "https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/ecomora-brand-identity.webp",
   },
 ];

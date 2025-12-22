@@ -5,7 +5,7 @@ import Star from "../ui/icons/Star";
 export default function HeroSection() {
   return (
     <section id="hero" className="">
-      <div className="bg-[linear-gradient(0deg,_#0E121B_2.87%,_#9284FA_38%,_#ffffff_70%,_#ffffff_100%)] pt-[170px]">
+      <div className="bg-[linear-gradient(0deg,_#0E121B_2.87%,_#9284FA_38%,_#ffffff_70%,_#ffffff_100%)] pt-[128px] md:pt-[170px]">
         <div className="mx-auto w-full space-y-11 px-4 text-center md:px-0 lg:max-w-[766px]">
           {/* Hero content */}
           <div className="mx-auto flex max-w-[400px] flex-col items-center gap-4 md:max-w-[500px] lg:max-w-full">
@@ -42,12 +42,12 @@ export default function HeroSection() {
         {/* Hero image */}
         <div className="relative mt-10 px-4 md:mt-20 lg:mt-[107px]">
           <img
-            src="/assets/images/hero-image.png"
+            src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/hero-image.webp"
             alt="Hero Image"
             className="mx-auto h-full w-full rounded-t-xl object-cover md:rounded-t-3xl lg:rounded-t-[42px] xl:w-[1302px]"
           />
 
-          <div className="absolute bottom-0 left-0 right-0 h-[265.203px] bg-[linear-gradient(0deg,_#0E121B_7.75%,_rgba(14,_18,_27,_0.50)_43.9%,_rgba(77,_72,_132,_0.00)_88.61%)]"></div>
+          <div className="absolute bottom-0 left-0 right-0 h-[100px] bg-[linear-gradient(0deg,_#0E121B_7.75%,_rgba(14,_18,_27,_0.50)_43.9%,_rgba(77,_72,_132,_0.00)_88.61%)] md:h-[265.203px]"></div>
         </div>
       </div>
     </section>

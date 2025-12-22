@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <section
       className={
-        "mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[150px] md:py-14 md:pt-[160px] lg:pb-20 lg:pt-[160px] xl:px-[112px]"
+        "mx-auto max-w-[1440px] overflow-hidden px-4 pb-10 pt-[150px] md:py-14 md:pt-[160px] lg:pb-20 xl:px-[112px]"
       }
     >
       <div className="space-y-4 text-center">
@@ -24,10 +24,10 @@ export default function HeroSection() {
       </div>
 
       {/* Image gallery */}
-      <div className="mt-16 grid grid-cols-1 gap-2 md:grid-cols-2 xl:grid-cols-[341px_1fr_341px] xl:gap-3">
+      <div className="mt-11 grid grid-cols-1 gap-2 md:mt-16 md:grid-cols-2 xl:grid-cols-[341px_1fr_341px] xl:gap-3">
         <StatColumn>
           <img
-            src="/assets/images/team-1.webp"
+            src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/team-1.webp"
             alt="team image 1"
             className="h-[329px] rounded-2xl object-cover md:rounded-[32px] md:object-top"
           />
@@ -36,7 +36,7 @@ export default function HeroSection() {
         </StatColumn>
 
         <img
-          src="/assets/images/team-2.webp"
+          src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/team-2.webp"
           alt="team image 2"
           className="h-[493px] w-full rounded-2xl object-cover md:col-span-2 md:col-start-1 md:row-start-1 md:rounded-[32px] xl:col-span-1 xl:col-start-2"
         />
@@ -49,7 +49,7 @@ export default function HeroSection() {
           />
 
           <img
-            src="/assets/images/team-3.webp"
+            src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/team-3.webp"
             alt="team image 3"
             className="h-[329px] rounded-2xl object-cover md:rounded-[32px] md:object-top"
           />

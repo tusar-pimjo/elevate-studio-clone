@@ -48,14 +48,14 @@ export default function AboutUsSection() {
       </div>
 
       <div className="mt-10 flex flex-col-reverse items-start gap-6 md:mt-[75px] md:flex-row md:gap-3 lg:gap-6">
-        <div className="grow w-full space-y-3">
+        <div className="w-full grow space-y-3">
           {aboutUsData.map((item, index) => (
             <AboutUsItem key={index} defaultOpen={index === 0} {...item} />
           ))}
         </div>
 
         <img
-          src="/assets/images/team-4.webp"
+          src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/team-4.webp"
           alt="team 4"
           className="w-full shrink-0 rounded-xl md:w-1/2 md:rounded-3xl"
         />

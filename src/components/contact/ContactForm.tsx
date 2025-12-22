@@ -23,7 +23,7 @@ export default function ContactForm() {
 
 function Content() {
   return (
-    <div className="relative isolate flex min-h-[500px] w-full items-end gap-y-11 overflow-hidden rounded-xl bg-[url('/assets/images/hanna-baptista.webp')] bg-cover bg-top md:w-1/2">
+    <div className="relative isolate flex min-h-[500px] w-full items-end gap-y-11 overflow-hidden rounded-xl bg-[url('https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/hanna-baptista.webp')] bg-cover bg-top md:w-1/2">
       <div className="w-full p-4 md:p-6 lg:p-9">
         {/* Title */}
         <div className="max-w-[452px] space-y-2 md:space-y-4">
@@ -52,17 +52,17 @@ function Content() {
             aria-label="Customer photos representing our client base"
           >
             <img
-              src="/assets/images/user-one.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-one.webp"
               alt="Happy customer"
               className="size-8 rounded-xl border-2 border-white"
             />
             <img
-              src="/assets/images/user-two.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-two.webp"
               alt="Happy customer"
               className="size-8 rounded-xl border-2 border-white"
             />
             <img
-              src="/assets/images/user-three.webp"
+              src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/user-three.webp"
               alt="Happy customer"
               className="size-8 rounded-xl border-2 border-white"
             />
@@ -103,7 +103,7 @@ function Content() {
 
 function Form() {
   return (
-    <form className="mx-auto flex w-full flex-col gap-y-6 rounded-xl bg-white p-3 md:w-1/2 md:rounded-2xl md:p-6 lg:mx-0 lg:p-8">
+    <form className="mx-auto flex w-full flex-col gap-y-5 rounded-xl bg-white p-3 md:w-1/2 md:gap-y-6 md:rounded-2xl md:p-6 lg:mx-0 lg:p-8">
       {/* Full name */}
       <div>
         <Label htmlFor="name" required={true}>
@@ -197,7 +197,7 @@ function Form() {
         />
       </div>
 
-      <Button type="submit" className="mt-2">
+      <Button type="submit" className="lg:mt-2">
         Send Message
       </Button>
     </form>

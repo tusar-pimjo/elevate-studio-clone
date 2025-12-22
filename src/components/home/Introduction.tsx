@@ -20,10 +20,10 @@ export default function Introduction() {
         <ul className="grid grid-cols-2 gap-3 rounded-2xl bg-gray-900 p-3 xl:grid-cols-4">
           {stats.map((stat) => (
             <li key={stat.title} className="rounded-xl bg-gray-800 p-4">
-              <h2 className="text-display-xl font-medium -tracking-[1.2px] text-white">
+              <h2 className="text-display-md md:text-display-xl font-medium -tracking-[1.2px] text-white">
                 {stat.value}
               </h2>
-              <h4 className="mt-5 text-display-xs text-text-disabled">
+              <h4 className="mt-4 md:mt-5 text-lg md:text-display-xs text-text-disabled">
                 {stat.title}
               </h4>
             </li>

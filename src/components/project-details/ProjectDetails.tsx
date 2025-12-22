@@ -4,7 +4,7 @@ export default function ProjectDetails() {
   return (
     <article className="mx-auto mb-20 mt-14 max-w-[800px] px-4 xl:px-0">
       <img
-        src="/assets/images/project-thumbnail-1.webp"
+        src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/project-thumbnail-1.webp"
         alt="application homepage"
         className="mb-10 rounded-xl md:mb-14 md:rounded-3xl"
       />
@@ -79,12 +79,12 @@ export default function ProjectDetails() {
 
         <div className="flex flex-col items-center gap-5 md:flex-row">
           <img
-            src="/assets/images/project-thumbnail-2.webp"
+            src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/project-thumbnail-2.webp"
             alt="mobile view of the dashboard"
             className="w-full rounded-2xl md:w-1/2"
           />
           <img
-            src="/assets/images/project-thumbnail-3.webp"
+            src="https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e/images/project-thumbnail-3.webp"
             alt="laptop view of the dashboard"
             className="w-full rounded-2xl md:w-1/2"
           />

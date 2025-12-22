@@ -113,7 +113,7 @@ function FAQItem({ id, question, answer, defaultOpen = false }: FAQ) {
             {question}
           </p>
 
-          <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-black text-white">
+          <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-gray-100 text-text-primary">
             {isOpen ? (
               <Minus className="size-[14px]" />
             ) : (
@@ -123,7 +123,7 @@ function FAQItem({ id, question, answer, defaultOpen = false }: FAQ) {
         </CollapsibleTrigger>
         <CollapsibleContent
           isOpen={isOpen}
-          className="mb-2 rounded-xl bg-[#f5f5f5] px-5 py-6 text-text-secondary"
+          className="rounded-xl px-5 pb-6 tracking-[0.16px] text-text-secondary"
         >
           {answer}
         </CollapsibleContent>

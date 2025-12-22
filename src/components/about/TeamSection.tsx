@@ -74,7 +74,7 @@ function MemberCard({
       )}
     >
       <img
-        src={`/assets/${image}`}
+        src={`https://assets.meku.app/attachments/de5846dc-238a-40c7-be62-0c4bdf9b072e${image}`}
         alt={name}
         className="w-full rounded-2xl object-cover object-center md:rounded-xl lg:h-[410px] lg:rounded-2xl"
       />
